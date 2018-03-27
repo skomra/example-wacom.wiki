@@ -1,1 +1,1 @@
-From here you navigate to the input-wacom guide or the xf86-input-wacom guide.
+Please select the guides of interest from the side bar: the input-wacom guide (prefaced with a K) or the xf86-input-wacom guide (prefaced with X).
