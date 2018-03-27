@@ -50,4 +50,4 @@ x value 13588
 </pre>
 
 ## Special Cases ##
-The previous code examples demonstrate the core of how you would need to read tablet events. The next two examples are more for corner cases or people building a compositor.
+The preceding code examples demonstrate the core concepts of how you would read tablet events. The next two examples (K4, K5) are more for corner cases or people building a compositor.
