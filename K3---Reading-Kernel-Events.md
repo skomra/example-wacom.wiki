@@ -6,8 +6,8 @@ To read events from the kernel we can read their file descriptor which is availa
 
 Compile and run pressure.c like this:
 <pre>
-$gcc -o pressure pressure.c
-$sudo ./pressure /dev/input/eventX
+$ gcc -o pressure pressure.c
+$ sudo ./pressure /dev/input/eventX
 </pre>
 
 Here we'll read events in a loop and (for the event types that we select) we'll print each axis event to the console.
@@ -29,12 +29,6 @@ while (1) {
 }
 </pre>
 
-Compile and run pressure.c like this:
-<pre>
-gcc -o pressure pressure.c
-sudo ./event-log /dev/input/eventX
-</pre>
-
 The pressure.c program displays the values of X, Y, and Pressure in separate columns. You can find the values of other event codes (tilt etc.) by adding checks for them in the event loop. Their event codes are found in [input-event-codes.h](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h).
 
 <pre>
@@ -50,4 +44,4 @@ x value 13588
 </pre>
 
 ## Special Cases ##
-The preceding code examples demonstrate the core concepts of how you would read tablet events. The next two examples (K4, K5) are more for corner cases or people building a compositor.
+The preceding code examples demonstrate the core concepts of how you would read tablet events. The next two examples (K4, K5) are less used cases. These less used cases would useful for those building a compositor.
