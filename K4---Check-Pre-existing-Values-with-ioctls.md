@@ -1,3 +1,5 @@
+Sections K1, K2, and K3 demonstrate the core of how you would read tablet events. Sections K4 and K5 are more for corner cases or people building a compositor.
+
 ### Check Pre-existing Values with ioctls ###
 
 In the first program, we read the value of events as they came to our program from <code>/dev/input</code>. In certain circumstances we'll want to check values from the tablet that existed before we started our application. To do this we'll need to use an ioctl. To be specific, we'll make use of the EVIOCGBIT macro inside an ioctl call. Then we'll check the relevant event codes. Specifically we're looking for the value of input_absinfo.value for the axes we are interested in.
