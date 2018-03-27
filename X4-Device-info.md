@@ -1,4 +1,4 @@
-This section uses the example code from the previous section: <code>find-pressure.c</code>.
+This section continues to use the example code from the previous section: <code>find-pressure.c</code>.
 
 ### Device info ###
 
