@@ -1,4 +1,4 @@
-Sections K1, K2, and K3 demonstrate the core concepts of how you would read tablet events. Sections K4 and K5 are more for corner cases or people building a compositor.
+Sections K1, K2, and K3 demonstrate the core concepts of how you would read tablet events. Sections K4 and K5 for those needing more specific information.
 
 ### Check Pre-existing Values with ioctls ###
 
