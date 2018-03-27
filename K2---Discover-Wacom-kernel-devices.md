@@ -14,6 +14,8 @@ Then (for our example code purposes) we'll then check if that name starts with "
 
 Example output:
 <pre>
+
+$ gcc -o devices devices.c 
 $ sudo ./devices 
 
 /dev/input/event6:    Wacom Intuos Pro M Finger
