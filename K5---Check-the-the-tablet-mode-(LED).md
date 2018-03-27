@@ -1,6 +1,6 @@
 ### Check the the tablet mode (LED) ###
 
-Recent Intuos Professional tablets have a mode switch. The mode switch state is show to the user on the hardware with LEDs. To distinguish the mode switch from other LEDs that might be on the tablet, it is best to call these LEDs the mode switch.
+Recent Intuos Professional tablets have a mode switch. The mode switch state is shown to the user on the hardware with LEDs. To distinguish the mode switch from other LEDs that might be on the tablet, it is best to call these LEDs the mode switch.
 
 To find the current state of the mode switch, we'll need to read from sysfs. Sysfs is a kernel file system where you get information about (among other things) hardware devices.
 
