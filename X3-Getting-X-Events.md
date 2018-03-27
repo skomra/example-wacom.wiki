@@ -53,6 +53,10 @@ Now that we've requested the events we just need to process them once they are s
 </pre>
 > Note: These events make use of the [Xlib cookie](http://who-t.blogspot.com/2009/07/xlib-cookie-events.html).
 
+To compile this program and run it use the following command:
+<pre> 
+gcc -o find-pressure find-pressure.c -lX11 -lXi && ./find-pressure 
+</pre>
 
 Here is a single example event output by this program:
 
