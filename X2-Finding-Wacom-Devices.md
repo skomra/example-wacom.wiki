@@ -2,6 +2,12 @@
 
 The example code for this section is <code>xinput-list-wacom-devices.c</code>. 
 
+Compile and run it as such:
+<pre>
+$ gcc -o xinput-list-wacom-devices xinput-list-wacom-devices.c -lX11 -lXi
+$ ./xinput-list-wacom-devices
+</pre>
+
 To work with X events from a Wacom tablet you'll need to first see which tablet devices are available. To do this we'll just use <code>XIQueryDevice()</code> with the <code>XIAllDevices</code> const value. 
 
 <pre>
