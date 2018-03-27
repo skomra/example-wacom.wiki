@@ -2,9 +2,7 @@
 
 To read the events from a device, we'll open a file descriptor for the device with the path "/dev/input/eventXX" (the path of the tablet in the input directory). 
 
-# Example Code #
-
-### Find Wacom kernel devices ###
+### Find Wacom kernel devices (Example Code) ###
 
 >Note: make sure you run all of these kernel code examples as sudo.
 
