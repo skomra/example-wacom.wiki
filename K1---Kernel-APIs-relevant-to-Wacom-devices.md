@@ -2,11 +2,11 @@
 
 #### Devices ####
 
-Wacom tablets generally create 3 types of kernel devices: Pen devices, Touch Devices and Pad Devices.
+Wacom tablets generally create one or more of the following three types of kernel devices: Pen devices, Touch Devices and Pad Devices.
 
 #### Events ####
 
-You get values from a device in the form of events. In the linux kernel source you can find that an input event has the struct format:
+You get values from an input device in the form of events. In the Linux kernel source you can find that an input event has the struct format:
 
 <pre>
 struct input_event {
@@ -44,7 +44,7 @@ For Wacom tablet devices, <code>EV_KEY</code> events give you information about 
 
 #### Codes ####
 
-Codes let you know how to interpret the values you get from the kernel. If you have a Wacom tablet, a quick way to see which event codes it supports is to use the utility evtest, which is available in most Linux distributions. Here is an example list of codes for one tablet:
+Codes let you know how to interpret the values you get from the kernel. If you have a Wacom tablet, a quick way to familiarize yourself with tablet event codes is to use the utility evtest with a Wacom device attached. (evtest is available in most Linux distributions). Here is an example list of codes for one tablet:
 
 <pre>
   Event type 0 (EV_SYN)
@@ -68,30 +68,21 @@ Codes let you know how to interpret the values you get from the kernel. If you h
     Event code 8 (REL_WHEEL)
   Event type 3 (EV_ABS)
     Event code 0 (ABS_X)
-
     Event code 1 (ABS_Y)
-
     Event code 2 (ABS_Z)
-
     Event code 5 (ABS_RZ)
-
     Event code 6 (ABS_THROTTLE)
-
     Event code 8 (ABS_WHEEL)
-
     Event code 24 (ABS_PRESSURE)
-
     Event code 25 (ABS_DISTANCE)
-
     Event code 26 (ABS_TILT_X)
-
     Event code 27 (ABS_TILT_Y)
-
     Event code 40 (ABS_MISC)
-
   Event type 4 (EV_MSC)
     Event code 0 (MSC_SERIAL)
 </pre>
+
+Note that the codes supported will differ from device to device.
 
 #### Values ####
 
@@ -106,10 +97,3 @@ Values have a Minimum and a Maximum which can be read from the kernel. Here's th
       Fuzz       4
       Resolution     200
 </pre>
-
-
-
-
-
-
-
