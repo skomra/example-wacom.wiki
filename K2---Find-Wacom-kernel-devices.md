@@ -1,4 +1,4 @@
-#### Getting Events ####
+### Getting Events ###
 
 To read the events from a device, we'll open a file descriptor for the device with the path "/dev/input/eventXX" (the path of the tablet in the input directory). 
 
