@@ -21,7 +21,7 @@ $ sudo ./devices
 /dev/input/event5:    Wacom Intuos Pro M Pen
 </pre>
 
-Notice that one device (here Intuos Pro) usually has three kernel devices associated with it: one each for the Pen, Pad, and Finger. To get events from the physical device you'll have to read events from each kernel device separately.
+Notice that one device (here Intuos Pro) can have up to three kernel devices associated with it: one each for the Pen, Pad, and Finger. (The EKR can have up to 5 devices associated with it.) To get events from the physical device you'll have to read events from each kernel device separately.
 
 ### Find Supported Events ###
 To utilize events from our device, we'll need to know which event codes our device supports.
