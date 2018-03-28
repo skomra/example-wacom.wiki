@@ -1,6 +1,6 @@
 ### Getting X Events ###
 
-Our next demo application we will focus on getting events from the Pen stylus device (id 16 above). As an example method of getting device events, this approach can easily be extended to the other device types.  
+In our next demo application we will focus on getting events from the Pen stylus device (id 16 in earlier parts of this tutorial). This approach can easily be extended to the other device types (e.g. Touch, Pad).  
 
 To work with the X Server we'll need to first get the display and then create an X window with XCreateSimpleWindow.
 
@@ -10,11 +10,7 @@ To work with the X Server we'll need to first get the display and then create an
                 800, 0, 0, WhitePixel(dpy, 0));
 </pre>
 
-> old: To get the X events for this Wacom Pen device we'll find a device that ends with the word "stylus" (similar to the string matching used above). Once we have located the stylus device we will set the deviceid on our XIEventMask with it.
-
-Next, to get events well want to select a device to get the events from. To find a Wacom device we'll iterate over the X server's list of devices until we find a device that ends with the substring "stylus". 
-
-Note there are other (better) ways to find the stylus and this method will only find the last stylus. You'll want to do more sophisticated device selection in your application.
+Next, to get events we'll want to select a device to get the events from. To find a Wacom device we'll iterate over the X server's list of devices until we find a device that ends with the substring "stylus", a quick and dirty way to get on to the next step. Of course there are other (better) ways to find the stylus and this method will only find the last stylus listed. You'll want to do more sophisticated device selection in your application.
 
 To get the list of devices we'll call XIQuerryDeivce with the display, the constant XIAllDevices, and an int which will serve as a return value for the number of devices.
 
