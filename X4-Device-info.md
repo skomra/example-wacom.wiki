@@ -12,7 +12,7 @@ Finally we'll read the values of the valuators as the device is moved around on 
 XGenericEventCookie *cookie = &ev.xcookie;
 </pre>
 
-Once we have the cookie we'll parse and display the valuators that are in the cookie's XIRawEvent data:
+Once we have the cookie we'll parse and display the valuators that are in the cookie's <code>XIRawEvent</code> data:
 
 <pre>
     for (i = 0; i < event->valuators.mask_len * 8; i++) {
