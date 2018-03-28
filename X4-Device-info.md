@@ -8,7 +8,9 @@ Once we've selected a device to monitor we'll check the labels for its valuators
 
 Finally we'll read the values of the valuators as the device is moved around on the tablet. To read a tablet event, we'll need to get the XEvent cookie. 
 
+<pre>
 XGenericEventCookie *cookie = &ev.xcookie;
+</pre>
 
 Once we have the cookie we'll parse and display the valuators that are in the cookie's XIRawEvent data:
 
