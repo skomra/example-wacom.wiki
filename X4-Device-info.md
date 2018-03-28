@@ -2,11 +2,11 @@ This section continues to use the example code from the previous section: <code>
 
 ### Device info ###
 
-To know what these valuators represent we'll need to take a step back and look at how we get the device information for this device.
+To know what these valuators represent we'll need to take a step back and look at how we get the information about a device.
 
-Once we've selected a device to monitor we'll check the labels for its valuators. To do this we'll check the label of each XIValuatorClass in a loop.  For most common devices you should see Absolute X, Absolute Y, Absolute Pressure, Absolute Tilt X, Absolute Tilt Y, and Absolute Wheel (The Wheel valuator is only used by certain styli. 
+Once we've selected a device to monitor we'll check the labels for its valuators. To do this we'll check the label of each XIValuatorClass in a loop.  For most common devices you should see Absolute X, Absolute Y, Absolute Pressure, Absolute Tilt X, Absolute Tilt Y, and Absolute Wheel (The Wheel valuator is only used by certain styli.)
 
-Finally we'll read the read the values of the valuators as the device is moved around on the tablet. To read a tablet event, we'll need to get the XEvent cookie. 
+Finally we'll read the values of the valuators as the device is moved around on the tablet. To read a tablet event, we'll need to get the XEvent cookie. 
 
 XGenericEventCookie *cookie = &ev.xcookie;
 
